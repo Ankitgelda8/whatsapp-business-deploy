@@ -1,2 +1,2 @@
-# Rebuild 2026-11-24: a selected client's holding statement can replace the template PDF.
+# Rebuild 2026-12-07: refuse a PDF send when Twilio stored a different customer's statement.
 FROM ghcr.io/ankitgelda8/whatsapp-business-platform/backend:latest
